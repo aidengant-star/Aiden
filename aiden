@@ -1,0 +1,19 @@
+whenSetup(function () {
+  makeNewDanceSpriteGroup(40, "SHARK", "spiral");
+  makeNewDanceSpriteGroup(39, "BEAR", "plus");
+  makeNewDanceSpriteGroup(38, "FROG", "grid");
+  makeNewDanceSpriteGroup(37, "MOOSE", "border");
+  setBackgroundEffectWithPaletteAI("higher_power", "rave");
+  setForegroundEffectExtended("music_notes");
+  startMappingEach("CAT", "tint", "treble");
+  makeAnonymousDanceSprite("CAT", {x: 200, y: 200});
+  startMappingEach(sprites, "tint", "bass");
+});
+
+whenKey("up", function () {
+  });
+
+everySeconds(1, "seconds", function () {
+  if (getTime("measures") > 2) {
+  }
+})
